@@ -28,8 +28,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -64,8 +64,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kigo-26.08.3.tar.xz",
-                    "sha256": "8be99d35778c62963b74d0b4d848817dc860648d5eccdeeb37e63b0e18ff6cdc",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kigo-26.12.0.tar.xz",
+                    "sha256": "a1d0948f38b9c2ffb717f1c5ff1ce682f5258dc22524a4f99cd62a59f8a00d26",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
